@@ -1,0 +1,27 @@
+{
+  "name": "html_escape",
+  "namespace": "gk",
+  "version": "0.1.0",
+  "type": "header-only",
+  "include": "include",
+  "license": "MIT",
+  "description": "Minimal HTML escaping utilities for C++.",
+  "keywords": [
+    "html",
+    "html-escape",
+    "escaping",
+    "security",
+    "xss",
+    "text-processing",
+    "cpp",
+    "header-only",
+    "vix"
+  ],
+  "repository": "https://github.com/Gaspardkirira/html_escape",
+  "authors": [
+    {
+      "name": "Gaspard Kirira",
+      "github": "Gaspardkirira"
+    }
+  ]
+}
